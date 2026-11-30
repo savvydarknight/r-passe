@@ -5,6 +5,17 @@
 | Metric | Value |
 |--------|-------|
 | Passports | 199 |
+| Routes | 39,466 (no change) |
+| Top ranked | AE (score: 160.6) |
+| Last ranked | SY (score: 30.7) |
+
+---
+
+## 2026-11-30
+
+| Metric | Value |
+|--------|-------|
+| Passports | 199 |
 | Routes | 39,466 (-1) |
 | Top ranked | AE (score: 160.6) |
 | Last ranked | SY (score: 30.7) |
