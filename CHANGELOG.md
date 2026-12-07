@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-07
+
+| Metric | Value |
+|--------|-------|
+| Passports | 199 |
+| Routes | 39,467 (+1) |
+| Top ranked | AE (score: 160.6) |
+| Last ranked | SY (score: 30.7) |
+
+---
+
 ## 2026-11-30
 
 | Metric | Value |
