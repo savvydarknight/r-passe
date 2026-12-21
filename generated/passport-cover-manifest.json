@@ -47,13 +47,13 @@
     "icon": "images/passport-covers/BA-40.webp",
     "hero": "images/passport-covers/BA-192.webp"
   },
+  "BB": {
+    "icon": "images/passport-covers/BB-40.webp",
+    "hero": "images/passport-covers/BB-192.webp"
+  },
   "BD": {
     "icon": "images/passport-covers/BD-40.webp",
     "hero": "images/passport-covers/BD-192.webp"
-  },
-  "BE": {
-    "icon": "images/passport-covers/BE-40.webp",
-    "hero": "images/passport-covers/BE-192.webp"
   },
   "BF": {
     "icon": "images/passport-covers/BF-40.webp",
@@ -83,6 +83,10 @@
     "icon": "images/passport-covers/BO-40.webp",
     "hero": "images/passport-covers/BO-192.webp"
   },
+  "BR": {
+    "icon": "images/passport-covers/BR-40.webp",
+    "hero": "images/passport-covers/BR-192.webp"
+  },
   "BS": {
     "icon": "images/passport-covers/BS-40.webp",
     "hero": "images/passport-covers/BS-192.webp"
@@ -94,10 +98,6 @@
   "BW": {
     "icon": "images/passport-covers/BW-40.webp",
     "hero": "images/passport-covers/BW-192.webp"
-  },
-  "BY": {
-    "icon": "images/passport-covers/BY-40.webp",
-    "hero": "images/passport-covers/BY-192.webp"
   },
   "BZ": {
     "icon": "images/passport-covers/BZ-40.webp",
@@ -123,13 +123,13 @@
     "icon": "images/passport-covers/CH-40.webp",
     "hero": "images/passport-covers/CH-192.webp"
   },
+  "CI": {
+    "icon": "images/passport-covers/CI-40.webp",
+    "hero": "images/passport-covers/CI-192.webp"
+  },
   "CL": {
     "icon": "images/passport-covers/CL-40.webp",
     "hero": "images/passport-covers/CL-192.webp"
-  },
-  "CM": {
-    "icon": "images/passport-covers/CM-40.webp",
-    "hero": "images/passport-covers/CM-192.webp"
   },
   "CN": {
     "icon": "images/passport-covers/CN-40.webp",
@@ -195,10 +195,6 @@
     "icon": "images/passport-covers/EH-40.webp",
     "hero": "images/passport-covers/EH-192.webp"
   },
-  "ER": {
-    "icon": "images/passport-covers/ER-40.webp",
-    "hero": "images/passport-covers/ER-192.webp"
-  },
   "ES": {
     "icon": "images/passport-covers/ES-40.webp",
     "hero": "images/passport-covers/ES-192.webp"
@@ -210,6 +206,10 @@
   "FI": {
     "icon": "images/passport-covers/FI-40.webp",
     "hero": "images/passport-covers/FI-192.webp"
+  },
+  "FJ": {
+    "icon": "images/passport-covers/FJ-40.webp",
+    "hero": "images/passport-covers/FJ-192.webp"
   },
   "FM": {
     "icon": "images/passport-covers/FM-40.webp",
@@ -247,9 +247,9 @@
     "icon": "images/passport-covers/GN-40.webp",
     "hero": "images/passport-covers/GN-192.webp"
   },
-  "GQ": {
-    "icon": "images/passport-covers/GQ-40.webp",
-    "hero": "images/passport-covers/GQ-192.webp"
+  "GR": {
+    "icon": "images/passport-covers/GR-40.webp",
+    "hero": "images/passport-covers/GR-192.webp"
   },
   "GT": {
     "icon": "images/passport-covers/GT-40.webp",
@@ -279,9 +279,9 @@
     "icon": "images/passport-covers/HT-40.webp",
     "hero": "images/passport-covers/HT-192.webp"
   },
-  "HU": {
-    "icon": "images/passport-covers/HU-40.webp",
-    "hero": "images/passport-covers/HU-192.webp"
+  "ID": {
+    "icon": "images/passport-covers/ID-40.webp",
+    "hero": "images/passport-covers/ID-192.webp"
   },
   "IE": {
     "icon": "images/passport-covers/IE-40.webp",
@@ -311,9 +311,9 @@
     "icon": "images/passport-covers/IT-40.webp",
     "hero": "images/passport-covers/IT-192.webp"
   },
-  "JM": {
-    "icon": "images/passport-covers/JM-40.webp",
-    "hero": "images/passport-covers/JM-192.webp"
+  "JO": {
+    "icon": "images/passport-covers/JO-40.webp",
+    "hero": "images/passport-covers/JO-192.webp"
   },
   "JP": {
     "icon": "images/passport-covers/JP-40.webp",
@@ -355,9 +355,9 @@
     "icon": "images/passport-covers/KZ-40.webp",
     "hero": "images/passport-covers/KZ-192.webp"
   },
-  "LB": {
-    "icon": "images/passport-covers/LB-40.webp",
-    "hero": "images/passport-covers/LB-192.webp"
+  "LA": {
+    "icon": "images/passport-covers/LA-40.webp",
+    "hero": "images/passport-covers/LA-192.webp"
   },
   "LC": {
     "icon": "images/passport-covers/LC-40.webp",
@@ -387,6 +387,10 @@
     "icon": "images/passport-covers/LU-40.webp",
     "hero": "images/passport-covers/LU-192.webp"
   },
+  "LV": {
+    "icon": "images/passport-covers/LV-40.webp",
+    "hero": "images/passport-covers/LV-192.webp"
+  },
   "LY": {
     "icon": "images/passport-covers/LY-40.webp",
     "hero": "images/passport-covers/LY-192.webp"
@@ -394,10 +398,6 @@
   "MA": {
     "icon": "images/passport-covers/MA-40.webp",
     "hero": "images/passport-covers/MA-192.webp"
-  },
-  "MC": {
-    "icon": "images/passport-covers/MC-40.webp",
-    "hero": "images/passport-covers/MC-192.webp"
   },
   "MD": {
     "icon": "images/passport-covers/MD-40.webp",
@@ -431,9 +431,9 @@
     "icon": "images/passport-covers/MN-40.webp",
     "hero": "images/passport-covers/MN-192.webp"
   },
-  "MT": {
-    "icon": "images/passport-covers/MT-40.webp",
-    "hero": "images/passport-covers/MT-192.webp"
+  "MO": {
+    "icon": "images/passport-covers/MO-40.webp",
+    "hero": "images/passport-covers/MO-192.webp"
   },
   "MU": {
     "icon": "images/passport-covers/MU-40.webp",
@@ -463,9 +463,9 @@
     "icon": "images/passport-covers/NA-40.webp",
     "hero": "images/passport-covers/NA-192.webp"
   },
-  "NG": {
-    "icon": "images/passport-covers/NG-40.webp",
-    "hero": "images/passport-covers/NG-192.webp"
+  "NE": {
+    "icon": "images/passport-covers/NE-40.webp",
+    "hero": "images/passport-covers/NE-192.webp"
   },
   "NL": {
     "icon": "images/passport-covers/NL-40.webp",
@@ -507,10 +507,6 @@
     "icon": "images/passport-covers/PH-40.webp",
     "hero": "images/passport-covers/PH-192.webp"
   },
-  "PK": {
-    "icon": "images/passport-covers/PK-40.webp",
-    "hero": "images/passport-covers/PK-192.webp"
-  },
   "PL": {
     "icon": "images/passport-covers/PL-40.webp",
     "hero": "images/passport-covers/PL-192.webp"
@@ -522,6 +518,10 @@
   "PT": {
     "icon": "images/passport-covers/PT-40.webp",
     "hero": "images/passport-covers/PT-192.webp"
+  },
+  "PW": {
+    "icon": "images/passport-covers/PW-40.webp",
+    "hero": "images/passport-covers/PW-192.webp"
   },
   "PY": {
     "icon": "images/passport-covers/PY-40.webp",
@@ -538,10 +538,6 @@
   "RS": {
     "icon": "images/passport-covers/RS-40.webp",
     "hero": "images/passport-covers/RS-192.webp"
-  },
-  "RU": {
-    "icon": "images/passport-covers/RU-40.webp",
-    "hero": "images/passport-covers/RU-192.webp"
   },
   "RW": {
     "icon": "images/passport-covers/RW-40.webp",
@@ -563,6 +559,10 @@
     "icon": "images/passport-covers/SD-40.webp",
     "hero": "images/passport-covers/SD-192.webp"
   },
+  "SE": {
+    "icon": "images/passport-covers/SE-40.webp",
+    "hero": "images/passport-covers/SE-192.webp"
+  },
   "SG": {
     "icon": "images/passport-covers/SG-40.webp",
     "hero": "images/passport-covers/SG-192.webp"
@@ -570,10 +570,6 @@
   "SI": {
     "icon": "images/passport-covers/SI-40.webp",
     "hero": "images/passport-covers/SI-192.webp"
-  },
-  "SK": {
-    "icon": "images/passport-covers/SK-40.webp",
-    "hero": "images/passport-covers/SK-192.webp"
   },
   "SL": {
     "icon": "images/passport-covers/SL-40.webp",
@@ -599,6 +595,10 @@
     "icon": "images/passport-covers/SS-40.webp",
     "hero": "images/passport-covers/SS-192.webp"
   },
+  "ST": {
+    "icon": "images/passport-covers/ST-40.webp",
+    "hero": "images/passport-covers/ST-192.webp"
+  },
   "SV": {
     "icon": "images/passport-covers/SV-40.webp",
     "hero": "images/passport-covers/SV-192.webp"
@@ -610,10 +610,6 @@
   "SZ": {
     "icon": "images/passport-covers/SZ-40.webp",
     "hero": "images/passport-covers/SZ-192.webp"
-  },
-  "TD": {
-    "icon": "images/passport-covers/TD-40.webp",
-    "hero": "images/passport-covers/TD-192.webp"
   },
   "TG": {
     "icon": "images/passport-covers/TG-40.webp",
@@ -655,9 +651,9 @@
     "icon": "images/passport-covers/TV-40.webp",
     "hero": "images/passport-covers/TV-192.webp"
   },
-  "TW": {
-    "icon": "images/passport-covers/TW-40.webp",
-    "hero": "images/passport-covers/TW-192.webp"
+  "TZ": {
+    "icon": "images/passport-covers/TZ-40.webp",
+    "hero": "images/passport-covers/TZ-192.webp"
   },
   "UA": {
     "icon": "images/passport-covers/UA-40.webp",
