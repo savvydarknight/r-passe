@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T04:23:05.611Z",
+  "generated_at": "2026-12-21T13:49:48.721Z",
   "universe_size": 200,
   "total_expected_pairs": 39402,
-  "total_missing_pairs": 252,
+  "total_missing_pairs": 253,
   "by_passport": [
     {
       "code": "EH",
@@ -229,6 +229,16 @@
       ]
     },
     {
+      "code": "PS",
+      "name": "Palestine",
+      "missing": [
+        "HK",
+        "MO",
+        "SY",
+        "XK"
+      ]
+    },
+    {
       "code": "TJ",
       "name": "Tajikistan",
       "missing": [
@@ -283,15 +293,6 @@
         "HK",
         "MO",
         "TW"
-      ]
-    },
-    {
-      "code": "PS",
-      "name": "Palestine",
-      "missing": [
-        "HK",
-        "MO",
-        "XK"
       ]
     },
     {
@@ -1375,6 +1376,14 @@
       "missing": [
         "EH",
         "MD"
+      ]
+    },
+    {
+      "code": "SY",
+      "name": "Syria",
+      "missing": [
+        "EH",
+        "PS"
       ]
     },
     {
@@ -2522,13 +2531,6 @@
     {
       "code": "ST",
       "name": "Sao Tome and Principe",
-      "missing": [
-        "EH"
-      ]
-    },
-    {
-      "code": "SY",
-      "name": "Syria",
       "missing": [
         "EH"
       ]
